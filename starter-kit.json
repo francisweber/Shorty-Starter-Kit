@@ -9,7 +9,8 @@
       "assets/styles/_variables.scss",
       "assets/styles/_reset.scss",
       "assets/styles/_typography.scss",
-      "assets/styles/_grid.scss"
+      "assets/styles/_grid.scss",
+      "assets/styles/_form-controls.scss"
     ]
   },
   "components": {
@@ -42,6 +43,42 @@
         "assets/preview/foundation.css",
         "assets/preview/foundation.js",
         "layouts/components/showcase-layout.tpl"
+      ]
+    },
+    "input": {
+      "resources": [
+        "data/pages/components/components/input.json",
+        "data/pages/components/components/input-disabled.json",
+        "data/pages/components/components/input-error.json",
+        "layouts/components/input.tpl"
+      ]
+    },
+    "textarea": {
+      "resources": [
+        "data/pages/components/components/textarea.json",
+        "layouts/components/textarea.tpl"
+      ]
+    },
+    "select": {
+      "resources": [
+        "data/pages/components/components/select.json",
+        "layouts/components/select.tpl"
+      ]
+    },
+    "checkbox": {
+      "resources": [
+        "data/pages/components/components/checkbox.json",
+        "data/pages/components/components/checkbox-checked.json",
+        "data/pages/components/components/checkbox-disabled.json",
+        "layouts/components/checkbox.tpl"
+      ]
+    },
+    "radio": {
+      "resources": [
+        "data/pages/components/components/radio.json",
+        "data/pages/components/components/radio-phone.json",
+        "data/pages/components/components/radio-post.json",
+        "layouts/components/radio.tpl"
       ]
     }
   }

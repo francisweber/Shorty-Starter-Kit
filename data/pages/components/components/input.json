@@ -1,0 +1,8 @@
+{
+  "id": "example-input",
+  "label": "Name",
+  "name": "name",
+  "placeholder": "Vor- und Nachname",
+  "autocomplete": "name",
+  "required": true
+}

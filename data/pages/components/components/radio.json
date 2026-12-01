@@ -1,0 +1,7 @@
+{
+  "id": "example-radio",
+  "label": "E-Mail",
+  "name": "contact-method",
+  "value": "email",
+  "checked": true
+}

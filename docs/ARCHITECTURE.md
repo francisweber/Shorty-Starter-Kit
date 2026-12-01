@@ -37,6 +37,7 @@ assets/styles/
   _reset.scss
   _typography.scss
   _grid.scss
+  _form-controls.scss
   starter-kit.scss
   _layout.scss       # optional, erst bei konkretem Bedarf
 ```
@@ -53,11 +54,13 @@ Es gibt ausschließlich den bestehenden Shorty-Core-Component-Contract. Komponen
 
 Inhaltsbilder und globale Schriften liegen in den Projekt-Assets; ihre Referenzen folgen den bestehenden Konventionen. Fest zur Komponente gehörende SVGs, Bilder oder Schriften liegen bei der Komponente. Komponentenstyles bleiben lokal. Komposition nutzt vorhandene Twig- und Shorty-Mechanismen. Eine zusätzliche Abhängigkeitsdeklaration oder Beispieldatei wird nur eingeführt, wenn der konkrete Bedarf nicht mit dem bestehenden Vertrag abbildbar ist.
 
+Die gemeinsamen Feld- und Auswahlstyles liegen in `_form-controls.scss`. Input, Textarea, Select, Checkbox und Radio bleiben optionale, eigenständige Komponenten. Das Projektraster bestimmt ihre äußere Anordnung. Native HTML-Attribute tragen die Zustände und die interne Anordnung bleibt beim Feld.
+
 ## 6. Komponentenübersicht und Inspector (Core)
 
 Der Core erzeugt die Komponenten-Page aus den registrierten Komponenten und rendert ihre tatsächlichen Templates. Das Starter-Kit liefert seitenlokale Instanzdaten, kompakte Varianten-Partials und die Visualisierung der berechneten Farb-Tokens und der globalen Typografie. Wenn ein Varianten-Partial vorhanden ist, definiert es sämtliche sichtbaren Beispiele seines Typs.
 
-**Der Styleguide visualisiert die Wirkung des Quellcodes, nicht den Quellcode selbst.** Die Standardvisualisierung zeigt eine bewusste Auswahl und bleibt unabhängig vom technischen Funktionsumfang minimalistisch. Button und Icon gehören fachlich zu den UI Components und werden als Teil der Foundation installiert.
+**Der Styleguide visualisiert die Wirkung des Quellcodes, nicht den Quellcode selbst.** Die Standardvisualisierung zeigt eine bewusste Auswahl und bleibt unabhängig vom technischen Funktionsumfang minimalistisch. Button und Icon gehören fachlich zu den UI Components und werden als Teil der Foundation installiert. Die Formularelemente erscheinen dort als visuelle Gruppe. Das optionale Gruppentemplate liegt im Showcase-Layout und ordnet nur tatsächlich installierte Beispiele an. Es erzeugt keine Komponentenabhängigkeiten.
 
 Der Core besitzt und betreibt den Inspector. Das Starter-Kit legt die Komponenten-Page über `layouts/components/showcase-layout.tpl` in seinen regulären Projektcontainer. Der Marker `data-guide-grid` sitzt am Grid, das diese Seite tatsächlich trägt. Das Overlay visualisiert dessen berechnete Spalten und Abstände. Farbflächen und Icon-Kacheln verwenden dieselben Grid-Regeln und responsive Spans. Vorschau-Ressourcen liegen unter `assets/preview/` und sind vom Produktionsbuild ausgeschlossen.
 

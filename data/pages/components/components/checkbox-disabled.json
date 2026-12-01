@@ -1,0 +1,7 @@
+{
+  "id": "example-checkbox-disabled",
+  "label": "Option nicht verfügbar",
+  "name": "unavailable",
+  "value": "yes",
+  "disabled": true
+}

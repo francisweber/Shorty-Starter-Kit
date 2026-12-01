@@ -1,0 +1,20 @@
+{
+  "id": "example-select",
+  "label": "Thema",
+  "name": "topic",
+  "value": "question",
+  "options": [
+    {
+      "value": "question",
+      "label": "Frage"
+    },
+    {
+      "value": "feedback",
+      "label": "Feedback"
+    },
+    {
+      "value": "other",
+      "label": "Sonstiges"
+    }
+  ]
+}

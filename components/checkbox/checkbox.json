@@ -1,0 +1,43 @@
+{
+  "metadataVersion": 1,
+  "name": "Checkbox",
+  "description": "Native Mehrfachauswahl oder Bestätigung.",
+  "category": "UI Components",
+  "dataSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "id",
+      "name",
+      "label",
+      "value"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+      },
+      "name": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "label": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "required": {
+        "type": "boolean"
+      },
+      "disabled": {
+        "type": "boolean"
+      },
+      "value": {
+        "type": "string"
+      },
+      "checked": {
+        "type": "boolean"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,6 +1,6 @@
 # Shorty Starter-Kit – Komponenten-Inventar
 
-Stand: 01.12.2026 · Planungsstand, keine Implementierungsvorgabe für alle Komponenten gleichzeitig
+Stand: 01.12.2026 · Foundation und Formularelemente implementiert
 
 ## 1. Foundation (verpflichtend)
 
@@ -17,7 +17,7 @@ Button und Icon sind als Foundation umgesetzt und erscheinen im Styleguide unter
 
 | ID | Funktion |
 |---|---|
-| input | Text, E-Mail, Passwort, Telefon, Nummer |
+| input | Text, E-Mail, Passwort, Nummer, Telefon, URL, Datum, Suche |
 | textarea | Mehrzeilige Eingabe |
 | select | Auswahlfeld |
 | checkbox | Mehrfachauswahl/Bestätigung |
@@ -72,9 +72,20 @@ Die IDs und Zuordnungen sind Arbeitskonventionen; die fachliche Liste bleibt erw
 
 Beispiele: `card-grid` nutzt `card`; eine Card kann `image`, `button` und `icon` verwenden. Header und Footer können `navigation` nutzen. Nicht jedes HTML-Element muss eine Shorty-Komponente werden. Gemeinsame Ressourcen nicht duplizieren; vorhandene Kompositionsmechanismen nutzen, technische Grenzen gezielt am realen Beispiel prüfen.
 
-Formularelemente bleiben einzeln verwendbar. `form` kombiniert sie zu einer vollständigen Eingabemaske. Der Showcase zeigt ein realistisches Formular mit Input, Select, Textarea, Checkbox, Radio, Buttons, Labels, Hilfetexten, Tooltip und exemplarischen Fehler-/Erfolgszuständen. Die einzelnen Elemente können zusätzlich isoliert gezeigt werden.
+Die fünf Formularelemente sind umgesetzt, einzeln installierbar und über reguläre Instanzen komponierbar. Der Styleguide zeigt repräsentative Beispiele gemeinsam unter **UI Components → Form Elements**. Im Inspector sind die Gruppe und jedes installierte Feld separat schaltbar.
 
-V1 liefert nur visuelle Darstellung, semantisch korrektes HTML und notwendiges UI-Verhalten. Keine eigene JS-Formularvalidierung, kein Versand, Backend oder API. Fehlerzustände werden über Beispieldaten dargestellt; die bestehende JSON-Schema-Validierung der Komponentendaten bleibt aktiv. Interaktive Komponenten wie Slider, Dropdown und Accordion benötigen dagegen funktionierendes UI-Verhalten.
+Eigenständig wiederverwendbare Funktionseinheiten sind Komponenten. Unselbstständige Bestandteile sind Partials. Die visuelle Gruppierung ist von der technischen Komponentenarchitektur unabhängig. Jede übergeordnete Komponente kann ein natives HTML-Formular mit diesen Feldern verwenden. Eine eigenständige Form-Komponente entsteht erst bei konkretem funktionalem Bedarf, etwa für gemeinsame Validierung oder Fehlerbehandlung.
+
+**Der Styleguide visualisiert die Wirkung des Quellcodes, nicht den Quellcode selbst.**
+
+| Komponente | Eigenschaften zusätzlich zu `id`, `name`, `label`, `required` und `disabled` |
+|---|---|
+| Input | `type`, `placeholder`, `value`, `autocomplete`, `readonly`, `help`, `invalid`, `error` |
+| Textarea | `placeholder`, `value`, `rows`, `readonly`, `help`, `invalid`, `error` |
+| Select | `options` mit `value`, `label` und optionalem `disabled`, vorausgewähltes `value`, `help`, `invalid`, `error` |
+| Checkbox und Radio | `value`, `checked` |
+
+Für spätere Figma-to-HTML-Zuordnungen sind drei Unterschiede relevant. Die DOM-ID muss pro Feld eindeutig sein, während native Radios einer Gruppe exakt denselben `name` teilen. Auswahlwerte und sichtbare Labels sind getrennte Daten. Fehler und Hilfetexte sind zusätzliche Inhalte, die das Template über `aria-describedby` mit dem Feld verknüpft. `readonly` gehört nur zu Input und Textarea. Die Schemas bleiben beim jeweiligen Typ im bestehenden Component Contract. Die Darstellung eines Fehlers per Instanzdaten setzt keine JavaScript-Validierung oder Übermittlung voraus.
 
 ## 6. Qualitätsanforderungen
 

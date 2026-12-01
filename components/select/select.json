@@ -1,0 +1,75 @@
+{
+  "metadataVersion": 1,
+  "name": "Select",
+  "description": "Native Einzelauswahl.",
+  "category": "UI Components",
+  "dataSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "id",
+      "name",
+      "label",
+      "options"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.:-]*$"
+      },
+      "name": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "label": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "required": {
+        "type": "boolean"
+      },
+      "disabled": {
+        "type": "boolean"
+      },
+      "help": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "invalid": {
+        "type": "boolean"
+      },
+      "error": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "value": {
+        "type": "string"
+      },
+      "options": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "disabled": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "value",
+            "label"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}

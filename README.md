@@ -4,12 +4,14 @@ Das Shorty Starter-Kit ist eine Projekterweiterung für die KI-gestützte Erstel
 
 Die Foundation ist implementiert. Der Core installiert globale Styles, Design-Tokens, Grid, Button und Icon in ein bestehendes Shorty-Projekt. Die Installation aus einem lokalen Kit-Verzeichnis übernimmt die Dateien einmalig und meldet Konflikte.
 
+Input, Textarea, Select, Checkbox und Radio sind optional und einzeln installierbar.
+
 ```sh
-shorty install starter-kit --source ../Shorty-Starter-Kit --all
+shorty install starter-kit --source ../Shorty-Starter-Kit --components input,textarea,select,checkbox,radio
 shorty serve 8080
 ```
 
-Die Komponenten-Page ist im Entwicklungsbetrieb unter `/components.html` verfügbar.
+Mit `--all` werden alle verfügbaren Komponenten installiert. Die Komponenten-Page ist im Entwicklungsbetrieb unter `/components.html` verfügbar.
 
 ## Dokumentation
 

@@ -1,0 +1,6 @@
+{
+  "id": "example-radio-phone",
+  "label": "Telefon",
+  "name": "contact-method",
+  "value": "phone"
+}

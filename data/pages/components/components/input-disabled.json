@@ -1,0 +1,7 @@
+{
+  "id": "example-input-disabled",
+  "label": "Kundennummer",
+  "name": "customer",
+  "value": "Noch nicht vergeben",
+  "disabled": true
+}

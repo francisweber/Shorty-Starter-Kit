@@ -1,0 +1,8 @@
+{
+  "id": "example-textarea",
+  "label": "Nachricht",
+  "name": "message",
+  "placeholder": "Wie können wir helfen?",
+  "rows": 4,
+  "help": "Bitte keine vertraulichen Daten eingeben."
+}

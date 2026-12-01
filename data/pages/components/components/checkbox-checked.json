@@ -1,0 +1,7 @@
+{
+  "id": "example-checkbox-checked",
+  "label": "Updates erhalten",
+  "name": "updates",
+  "value": "yes",
+  "checked": true
+}

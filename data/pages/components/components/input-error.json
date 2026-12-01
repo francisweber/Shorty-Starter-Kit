@@ -1,0 +1,8 @@
+{
+  "id": "example-input-error",
+  "label": "E-Mail",
+  "name": "email",
+  "type": "email",
+  "value": "mail.example",
+  "error": "Bitte eine gültige E-Mail-Adresse eingeben."
+}

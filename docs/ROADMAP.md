@@ -16,7 +16,7 @@ Der Core verwaltet die einmalige Installation, rendert verschachtelte Komponente
 |---|---|
 | A – Design-System | Zentrale Variablen, Reset, Typografie, Grid und `starter-kit.scss`; abgeschlossen |
 | B – Foundation-Komponenten | Button und Icon, repräsentative Beispieldaten; abgeschlossen |
-| C – Formulare/UI | Einzelne Felder und zusammengesetztes Formular; visuelle Zustände ohne eigene Formularvalidierung |
+| C – Formulare/UI | Input, Textarea, Select, Checkbox und Radio mit gemeinsamer Styleguide-Gruppe abgeschlossen |
 | D – Content | Rich Text, Image, Card, Accordion, Slider und bedarfsorientierte weitere Komponenten |
 | E – Sections | Header, Footer, Hero und weitere für Referenzwebsite erforderliche Bereiche |
 | F – Praxistest | Vollständiges neues Kundenprojekt ohne Figma-Vorlage; selektive und vollständige Installation, individuelle Anpassung, responsiver Showcase und sauberer Produktionsbuild |
@@ -25,7 +25,7 @@ Core- und Starter-Kit-Arbeit dürfen anhand konkreter Anforderungen verzahnt wer
 
 ## 4. Offene Arbeit
 
-- Formularelemente und Zusammensetzung eines Formulars als nächster separater Auftrag.
+- Eigenständige Form-Komponente erst bei konkretem Bedarf, etwa für gemeinsame Validierung oder Fehlerbehandlung.
 - Konkrete Layout- und Seitenvorlagen für das spätere Referenzprojekt.
 - Installation direkt aus einem Git-Repository.
 

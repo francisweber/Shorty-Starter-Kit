@@ -1,0 +1,6 @@
+{
+  "id": "example-checkbox",
+  "label": "Newsletter abonnieren",
+  "name": "newsletter",
+  "value": "yes"
+}
