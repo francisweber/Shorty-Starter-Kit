@@ -1,6 +1,6 @@
 # Shorty Starter-Kit – Komponenten-Inventar
 
-Stand: 30.11.2026 · Planungsstand, keine Implementierungsvorgabe für alle Komponenten gleichzeitig
+Stand: 01.12.2026 · Planungsstand, keine Implementierungsvorgabe für alle Komponenten gleichzeitig
 
 ## 1. Foundation (verpflichtend)
 
@@ -10,6 +10,8 @@ Globale Design-Tokens, Reset, Typografie, Grid/Container und zentraler Style-Ein
 |---|---|
 | button | Primary, Secondary, Outline, Ghost; Größen, Icon, Disabled; semantisch Link oder Button nach Anwendungsfall |
 | icon | Wiederverwendbare SVG-Icons, Größen und Farben; zugängliche Beschriftung bei Bedarf |
+
+Button und Icon sind als Foundation umgesetzt und erscheinen im Styleguide unter **UI Components**. Die Standardvorschau zeigt fünf Button-Darstellungen und drei Größen sowie je ein Beispiel der sechs Icons. Zusätzliche Funktionen wie Icon-only-Buttons und abweichende Icon-Größen oder -Farben bleiben über reguläre Instanzdaten verfügbar.
 
 ## 2. Optionale UI Components
 
