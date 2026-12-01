@@ -1,0 +1,90 @@
+{
+  "metadataVersion": 1,
+  "name": "Button",
+  "description": "Beschriftete Aktion oder Link mit optionalem dekorativem Icon.",
+  "category": "UI Components",
+  "dataSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "label"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "variant": {
+        "enum": [
+          "primary",
+          "secondary",
+          "outline",
+          "ghost"
+        ]
+      },
+      "size": {
+        "enum": [
+          "sm",
+          "md",
+          "lg"
+        ]
+      },
+      "disabled": {
+        "type": "boolean"
+      },
+      "type": {
+        "enum": [
+          "button",
+          "submit",
+          "reset"
+        ]
+      },
+      "href": {
+        "type": "string",
+        "pattern": "^(?:(?:https?://|mailto:|tel:)[^\\s\\\\]+|(?:/(?!/)|[?#]|\\.\\.?/)[^\\s\\\\]*|[A-Za-z0-9_-][A-Za-z0-9_./?&=%#-]*)$"
+      },
+      "icon": {
+        "enum": [
+          "arrow-right",
+          "check",
+          "close",
+          "menu",
+          "plus",
+          "search"
+        ]
+      },
+      "iconPosition": {
+        "enum": [
+          "start",
+          "end"
+        ]
+      },
+      "iconOnly": {
+        "type": "boolean"
+      }
+    },
+    "additionalProperties": false,
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "iconOnly": {
+              "const": true
+            }
+          },
+          "required": [
+            "iconOnly"
+          ]
+        },
+        "then": {
+          "required": [
+            "icon"
+          ],
+          "properties": {
+            "icon": true
+          }
+        }
+      }
+    ]
+  }
+}

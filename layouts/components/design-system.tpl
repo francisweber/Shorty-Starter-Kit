@@ -1,0 +1,20 @@
+<script type="module" src="assets/preview/foundation.js"></script>
+<article class="sg-section" data-guide-id="colors">
+    <header class="sg-section-head"><h3 data-guide-name>Farben und Design-Tokens</h3><code>assets/styles/_variables.scss</code></header>
+    <div class="sk-grid kit-swatches" data-kit-colors></div>
+</article>
+<article class="sg-section" data-guide-id="typography">
+    <header class="sg-section-head"><h3 data-guide-name>Typografie</h3><code>assets/styles/_typography.scss</code></header>
+    <div class="kit-type">
+        <h1>Überschrift H1</h1><h2>Überschrift H2</h2><h3>Überschrift H3</h3>
+        <h4>Überschrift H4</h4><h5>Überschrift H5</h5><h6>Überschrift H6</h6>
+        <p>Gute Typografie erleichtert das Lesen längerer Inhalte. Eine angenehme Zeilenlänge und eine klare Reihenfolge geben Orientierung. <strong>Wichtige Aussagen</strong> lassen sich betonen, während <em>ergänzende Begriffe</em> zurückhaltend ausgezeichnet werden.</p>
+        <p>Absätze geben einem Text Raum zum Atmen. Das hilft besonders bei erklärenden Inhalten, die auf kleinen und großen Bildschirmen lesbar bleiben sollen. Ein <a href="#shorty-guide">Link zum Seitenanfang</a> zeigt, wie Verweise mitten im Fließtext aussehen.</p>
+        <ul><li>Lesbare Zeilenlänge wählen</li><li>Zusammengehörige Gedanken gruppieren</li></ul>
+        <ol><li>Überschriften sinnvoll gliedern</li><li>Abstände zwischen Elementen prüfen</li></ol>
+        <blockquote>
+            <p>Eine gute Gestaltung lässt den Inhalt klar hervortreten.</p>
+            <footer><cite>Shorty Styleguide · typografisches Beispiel</cite></footer>
+        </blockquote>
+    </div>
+</article>

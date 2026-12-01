@@ -1,0 +1,12 @@
+.sk-icon {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.sk-icon--primary {
+    color: var(--sk-color-primary, #164caa);
+}
+
+.sk-icon--muted {
+    color: var(--sk-color-on-disabled, #526170);
+}

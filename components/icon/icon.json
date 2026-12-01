@@ -1,0 +1,44 @@
+{
+  "metadataVersion": 1,
+  "name": "Icon",
+  "description": "SVG-Symbol. Ohne Beschriftung ist es dekorativ; mit Beschriftung ist es ein zugängliches Bild.",
+  "category": "UI Components",
+  "dataSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "enum": [
+          "arrow-right",
+          "check",
+          "close",
+          "menu",
+          "plus",
+          "search"
+        ]
+      },
+      "size": {
+        "enum": [
+          "sm",
+          "md",
+          "lg"
+        ]
+      },
+      "color": {
+        "enum": [
+          "inherit",
+          "primary",
+          "muted"
+        ]
+      },
+      "label": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "additionalProperties": false
+  }
+}

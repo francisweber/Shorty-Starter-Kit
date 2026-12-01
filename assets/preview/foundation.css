@@ -1,0 +1,14 @@
+.kit-example { display: grid; justify-items: start; gap: .45rem; }
+.kit-example small, .kit-swatches small {
+    color: #546272;
+    font: .75rem/1.45 ui-monospace, monospace;
+}
+/* Swatches and icon tiles occupy tracks of the same project grid as the page. */
+.kit-swatches > *, .kit-icon-examples > * {
+    --sk-span: round(down, calc(var(--sk-grid-columns) / 2), 1);
+    --sk-span-tablet: round(down, calc(var(--sk-grid-columns) / 4), 1);
+}
+.kit-swatches code { display: block; font-size: .72rem; overflow-wrap: anywhere; }
+.kit-swatch { height: 2rem; margin-bottom: .35rem; border-radius: .2rem; outline: 1px solid #d5dbe2; }
+.kit-type { max-inline-size: 64ch; }
+.kit-icon-examples .kit-example { justify-items: center; grid-template-rows: 2rem auto; align-items: center; }

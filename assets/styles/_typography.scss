@@ -1,0 +1,31 @@
+body {
+    background: var(--sk-color-surface);
+    color: var(--sk-color-text);
+    font-family: var(--sk-font-body);
+    font-size: var(--sk-font-size);
+    line-height: var(--sk-line-height);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+}
+
+a {
+    color: var(--sk-color-primary);
+    text-underline-offset: .15em;
+}
+
+a:hover {
+    color: var(--sk-color-primary-hover);
+}
+
+blockquote {
+    margin: var(--sk-space-6) 0;
+    padding-inline-start: var(--sk-space-4);
+    border-inline-start: .2rem solid var(--sk-color-secondary-hover);
+}
+
+blockquote > footer {
+    color: var(--sk-color-on-disabled);
+    font-size: var(--sk-font-small);
+}

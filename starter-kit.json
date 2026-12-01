@@ -1,0 +1,48 @@
+{
+  "foundation": {
+    "components": [
+      "button",
+      "icon"
+    ],
+    "files": [
+      "assets/styles/starter-kit.scss",
+      "assets/styles/_variables.scss",
+      "assets/styles/_reset.scss",
+      "assets/styles/_typography.scss",
+      "assets/styles/_grid.scss"
+    ]
+  },
+  "components": {
+    "button": {
+      "resources": [
+        "data/pages/components/components/button.json",
+        "data/pages/components/components/button-secondary.json",
+        "data/pages/components/components/button-outline.json",
+        "data/pages/components/components/button-ghost.json",
+        "data/pages/components/components/button-size-sm.json",
+        "data/pages/components/components/button-size-md.json",
+        "data/pages/components/components/button-size-lg.json",
+        "data/pages/components/components/button-disabled.json",
+        "layouts/components/button.tpl"
+      ],
+      "requires": [
+        "icon"
+      ]
+    },
+    "icon": {
+      "resources": [
+        "data/pages/components/components/icon.json",
+        "data/pages/components/components/icon-check.json",
+        "data/pages/components/components/icon-close.json",
+        "data/pages/components/components/icon-menu.json",
+        "data/pages/components/components/icon-plus.json",
+        "data/pages/components/components/icon-search.json",
+        "layouts/components/icon.tpl",
+        "layouts/components/design-system.tpl",
+        "assets/preview/foundation.css",
+        "assets/preview/foundation.js",
+        "layouts/components/showcase-layout.tpl"
+      ]
+    }
+  }
+}
