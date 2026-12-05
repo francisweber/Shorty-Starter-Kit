@@ -1,18 +1,18 @@
 .sk-button {
-    --sk-button-bg: var(--sk-color-primary, #164caa);
-    --sk-button-hover: var(--sk-color-primary-hover, #123d88);
-    --sk-button-text: var(--sk-color-on-primary, #fff);
+    --sk-button-bg: var(--color-primary, #164caa);
+    --sk-button-hover: var(--color-primary-hover, #123d88);
+    --sk-button-text: var(--color-on-primary, #fff);
     --sk-button-border: transparent;
 
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: var(--sk-space-2, 0.5rem);
+    gap: var(--space-2, 0.5rem);
     min-block-size: 2.5rem;
     max-inline-size: 100%;
-    padding: var(--sk-space-2, 0.5rem) var(--sk-space-4, 1rem);
+    padding: var(--space-2, 0.5rem) var(--space-4, 1rem);
     border: 1px solid var(--sk-button-border);
-    border-radius: var(--sk-radius-small, 0.25rem);
+    border-radius: var(--radius-small, 0.25rem);
     background-color: var(--sk-button-bg);
     color: var(--sk-button-text);
     font: inherit;
@@ -34,12 +34,12 @@
 .sk-button--secondary,
 .sk-button--outline,
 .sk-button--ghost {
-    --sk-button-hover: var(--sk-color-secondary-hover, #d7e3f7);
-    --sk-button-text: var(--sk-color-primary, #164caa);
+    --sk-button-hover: var(--color-secondary-hover, #d7e3f7);
+    --sk-button-text: var(--color-primary, #164caa);
 }
 
 .sk-button--secondary {
-    --sk-button-bg: var(--sk-color-secondary, #e7eefb);
+    --sk-button-bg: var(--color-secondary, #e7eefb);
 }
 
 .sk-button--outline,
@@ -48,19 +48,19 @@
 }
 
 .sk-button--outline {
-    --sk-button-border: var(--sk-color-primary, #164caa);
+    --sk-button-border: var(--color-primary, #164caa);
 }
 
 .sk-button--sm {
     min-block-size: 2.125rem;
-    padding: var(--sk-space-1, 0.25rem) var(--sk-space-3, 0.75rem);
-    font-size: var(--sk-font-small, 0.875rem);
+    padding: var(--space-1, 0.25rem) var(--space-3, 0.75rem);
+    font-size: var(--font-small, 0.875rem);
 }
 
 .sk-button--lg {
     min-block-size: 2.875rem;
-    padding: var(--sk-space-3, 0.75rem) var(--sk-space-4, 1rem);
-    font-size: var(--sk-font-large, 1.125rem);
+    padding: var(--space-3, 0.75rem) var(--space-4, 1rem);
+    font-size: var(--font-large, 1.125rem);
 }
 
 .sk-button:hover {
@@ -68,19 +68,19 @@
 }
 
 .sk-button:focus-visible {
-    outline: 2px solid var(--sk-color-focus, #164caa);
+    outline: 2px solid var(--color-focus, #164caa);
     outline-offset: 3px;
 }
 
 .sk-button:disabled,
 .sk-button[aria-disabled="true"] {
     border-color: transparent;
-    background-color: var(--sk-color-disabled, #edf0f3);
-    color: var(--sk-color-on-disabled, #526170);
+    background-color: var(--color-disabled, #edf0f3);
+    color: var(--color-on-disabled, #526170);
     cursor: not-allowed;
 }
 
 .sk-button--icon-only {
     aspect-ratio: 1;
-    padding-inline: var(--sk-space-2, 0.5rem);
+    padding-inline: var(--space-2, 0.5rem);
 }

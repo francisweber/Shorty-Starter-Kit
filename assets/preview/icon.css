@@ -1,0 +1,8 @@
+.kit-example { display: grid; justify-items: start; gap: .45rem; }
+.kit-example small {
+    color: #546272;
+    font: .75rem/1.45 ui-monospace, monospace;
+}
+.kit-icon-examples .kit-example { justify-items: center; grid-template-rows: 2rem auto; align-items: center; }
+
+.kit-icon-examples small { min-inline-size: 0; overflow-wrap: anywhere; text-align: center; }

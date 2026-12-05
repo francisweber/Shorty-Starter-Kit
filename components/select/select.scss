@@ -1,1 +1,18 @@
+.sk-field { display: grid; gap: var(--space-1, .25rem); min-inline-size: 0; color: var(--color-text); }
+.sk-field__label { font-size: var(--font-small); font-weight: var(--font-semibold); }
+.sk-field__control {
+    inline-size: 100%; min-inline-size: 0; min-block-size: 2.5rem;
+    padding: var(--space-2, .5rem) var(--space-3, .75rem);
+    border: 1px solid var(--color-field-border); border-radius: var(--radius-small, .25rem);
+    background-color: var(--color-surface); color: inherit; font: inherit;
+}
+.sk-field__control[readonly], .sk-field__control:disabled { background-color: var(--color-disabled); color: var(--color-on-disabled); }
+.sk-field__control:disabled { cursor: not-allowed; }
+.sk-field__control::placeholder { color: var(--color-on-disabled); }
+.sk-field__control[aria-invalid="true"] { border-color: var(--color-error); }
+.sk-field__help, .sk-field__error { margin: 0; font-size: var(--font-small); }
+.sk-field__help { color: var(--color-on-disabled); }
+.sk-field__error { color: var(--color-error); }
+.sk-field__control:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
 .sk-select { text-overflow: ellipsis; }

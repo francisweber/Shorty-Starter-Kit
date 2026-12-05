@@ -1,3 +1,3 @@
-<div class="sk-grid kit-form-examples">
-    {{ component('textarea', 'textarea') }}
+<div class="grid kit-form-examples">
+    <div class="full">{{ component('textarea', 'textarea') }}</div>
 </div>

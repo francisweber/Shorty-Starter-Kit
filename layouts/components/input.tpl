@@ -1,5 +1,5 @@
-<div class="sk-grid kit-form-examples">
-    {{ component('input', 'input') }}
-    {{ component('input', 'input-disabled') }}
-    {{ component('input', 'input-error') }}
+<div class="grid kit-form-examples">
+    <div class="full">{{ component('input', 'input') }}</div>
+    <div class="full">{{ component('input', 'input-disabled') }}</div>
+    <div class="full">{{ component('input', 'input-error') }}</div>
 </div>

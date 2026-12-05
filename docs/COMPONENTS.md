@@ -2,16 +2,20 @@
 
 Stand: 01.12.2026 · Foundation und Formularelemente implementiert
 
-## 1. Foundation (verpflichtend)
+## 1. Core-Foundation und Designwerte
 
-Globale Design-Tokens, Reset, Typografie, Grid/Container und zentraler Style-Einstieg; zusätzliche Layoutstyles nur bei Bedarf. Dazu die Komponenten `button` und `icon`. Die Foundation ist Teil des Starter-Kits, nicht mit dem Shorty-Core zu verwechseln.
+Grid, Container, Subgrid, Breakpoints und Ausgangskonfiguration kommen ausschließlich aus der Core-Foundation. Das Starter-Kit katalogisiert keine Grid-Dateien oder Grid-Komponenten als verpflichtende Grundlage. `button` und `icon` sind unabhängig auswählbare Komponenten; `button` deklariert `icon` als tatsächliche Abhängigkeit.
+
+Der Installer übernimmt die Designwerte einmalig über `foundation.designValues` in die vorhandenen Core-Foundation-Dateien. Die Komponenten-Page zeigt die daraus resultierenden Farb-Tokens und Projekt-Typografie unter **UI Components**.
+
+Allgemeine Werte für Komponenten und Vorschau sind `--space-1`, `--space-2`, `--space-3`, `--space-4`, `--space-6` und `--radius-small`. Button-Zustandswerte wie `--sk-button-bg` bleiben komponentenintern.
 
 | Komponente | Umfang |
 |---|---|
 | button | Primary, Secondary, Outline, Ghost; Größen, Icon, Disabled; semantisch Link oder Button nach Anwendungsfall |
 | icon | Wiederverwendbare SVG-Icons, Größen und Farben; zugängliche Beschriftung bei Bedarf |
 
-Button und Icon sind als Foundation umgesetzt und erscheinen im Styleguide unter **UI Components**. Die Standardvorschau zeigt fünf Button-Darstellungen und drei Größen sowie je ein Beispiel der sechs Icons. Zusätzliche Funktionen wie Icon-only-Buttons und abweichende Icon-Größen oder -Farben bleiben über reguläre Instanzdaten verfügbar.
+Button und Icon erscheinen im Styleguide unter **UI Components**, sind aber nicht verpflichtend. Die Standardvorschau zeigt fünf Button-Darstellungen und drei Größen sowie je ein Beispiel der sechs Icons. Zusätzliche Funktionen wie Icon-only-Buttons und abweichende Icon-Größen oder -Farben bleiben über reguläre Instanzdaten verfügbar.
 
 ## 2. Optionale UI Components
 

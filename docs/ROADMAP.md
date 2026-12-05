@@ -1,29 +1,28 @@
 # Shorty Starter-Kit – Roadmap
 
-Stand: 01.12.2026
+Stand: 05.12.2026
 
 ## 1. Foundation abgeschlossen
 
-Die Foundation umfasst globale Design-Tokens, Reset, Typografie, Grid, Button und Icon. Installation aus einer lokalen Quelle, Validierung, responsive Komponenten-Page und Produktionsbuild wurden in einem getrennten Shorty-Projekt geprüft.
+Die gemeinsame Grid-Foundation gehört zum Core. Das Starter-Kit liefert auswählbare Komponenten und Designwerte für die einmalige Übernahme in vorhandene Core-Foundation-Dateien. Installation aus einer lokalen Quelle, Validierung, responsive Komponenten-Page und Produktionsbuild wurden in einem getrennten Shorty-Projekt geprüft.
 
 ## 2. Core-Voraussetzungen umgesetzt
 
-Der Core verwaltet die einmalige Installation, rendert verschachtelte Komponenten über Twig und stellt Komponenten-Page, Inspector und Build-Isolation bereit. Das Starter-Kit liefert die Vorschauinstanzen und den Messpunkt für das projektunabhängige Grid-Overlay.
+Der Core verwaltet die einmalige Installation, rendert verschachtelte Komponenten über Twig und stellt Komponenten-Page, Inspector und Build-Isolation bereit. Der Core bietet die gemeinsame Gliederung in **UI Components** und **Components** sowie die Vorschau der Projektfarben und Typografie. Das Starter-Kit liefert Vorschauinstanzen, Varianten-Partials und den Messpunkt für das Grid-Overlay.
 
-## 3. Starter-Kit entwickeln (separates Repository)
+## 3. Funktionaler Ausbau nach Fertigstellung des Figma-Importers
 
-| Phase | Ergebnis / Abnahme |
-|---|---|
-| A – Design-System | Zentrale Variablen, Reset, Typografie, Grid und `starter-kit.scss`; abgeschlossen |
-| B – Foundation-Komponenten | Button und Icon, repräsentative Beispieldaten; abgeschlossen |
-| C – Formulare/UI | Input, Textarea, Select, Checkbox und Radio mit gemeinsamer Styleguide-Gruppe abgeschlossen |
-| D – Content | Rich Text, Image, Card, Accordion, Slider und bedarfsorientierte weitere Komponenten |
-| E – Sections | Header, Footer, Hero und weitere für Referenzwebsite erforderliche Bereiche |
-| F – Praxistest | Vollständiges neues Kundenprojekt ohne Figma-Vorlage; selektive und vollständige Installation, individuelle Anpassung, responsiver Showcase und sauberer Produktionsbuild |
+- Responsive Navigation und Mobile-Menü
+- Header und Footer
+- Hero
+- Text-Bild-Komponenten
+- Accordion, Tabs und Slider
+- Breadcrumb und Pagination
+- Erweiterte Formularelemente
 
-Core- und Starter-Kit-Arbeit dürfen anhand konkreter Anforderungen verzahnt werden; keine vorsorglichen Core-Erweiterungen nur aufgrund der gesamten Komponenten-Wunschliste. Komponenten-Inventar bleibt ein wachsender Bestand.
+Interaktionen bevorzugen native Browserfunktionen und Vanilla JavaScript. JavaScript-Bibliotheken bleiben optional. Zweispaltige Typografie und weiterer gestalterischer Feinschliff sind zurückgestellt.
 
-## 4. Offene Arbeit
+## 4. Weitere offene Arbeit
 
 - Eigenständige Form-Komponente erst bei konkretem Bedarf, etwa für gemeinsame Validierung oder Fehlerbehandlung.
 - Konkrete Layout- und Seitenvorlagen für das spätere Referenzprojekt.

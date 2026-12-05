@@ -9,10 +9,10 @@
     <button class="{{ classes }}"{% if iconOnly %} aria-label="{{ data.label }}"{% endif %} type="{{ data.type|default('button') }}"{% if disabled %} disabled{% endif %}>
 {%- endif -%}
     {%- if data.icon is defined and data.iconPosition|default('start') == 'start' -%}
-        {%- include 'components/icon/icon.tpl' with {data: {name: data.icon, size: 'sm'}} only -%}
+        {{- component('icon', {name: data.icon, size: 'sm'}, 'icon') -}}
     {%- endif -%}
     {% if not iconOnly %}<span>{{ data.label }}</span>{% endif %}
     {%- if data.icon is defined and data.iconPosition|default('start') == 'end' -%}
-        {%- include 'components/icon/icon.tpl' with {data: {name: data.icon, size: 'sm'}} only -%}
+        {{- component('icon', {name: data.icon, size: 'sm'}, 'icon') -}}
     {%- endif -%}
 {%- if link -%}</a>{%- else -%}</button>{%- endif -%}

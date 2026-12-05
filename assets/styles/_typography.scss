@@ -1,9 +1,18 @@
+:root {
+    --font-body: system-ui, sans-serif;
+    --font-size: 1rem;
+    --font-small: 0.875rem;
+    --font-large: 1.125rem;
+    --line-height: 1.5;
+    --font-semibold: 600;
+}
+
 body {
-    background: var(--sk-color-surface);
-    color: var(--sk-color-text);
-    font-family: var(--sk-font-body);
-    font-size: var(--sk-font-size);
-    line-height: var(--sk-line-height);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size);
+    line-height: var(--line-height);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -11,21 +20,21 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-    color: var(--sk-color-primary);
+    color: var(--color-primary);
     text-underline-offset: .15em;
 }
 
 a:hover {
-    color: var(--sk-color-primary-hover);
+    color: var(--color-primary-hover);
 }
 
 blockquote {
-    margin: var(--sk-space-6) 0;
-    padding-inline-start: var(--sk-space-4);
-    border-inline-start: .2rem solid var(--sk-color-secondary-hover);
+    margin: var(--space-6) 0;
+    padding-inline-start: var(--space-4);
+    border-inline-start: .2rem solid var(--color-secondary-hover);
 }
 
 blockquote > footer {
-    color: var(--sk-color-on-disabled);
-    font-size: var(--sk-font-small);
+    color: var(--color-on-disabled);
+    font-size: var(--font-small);
 }

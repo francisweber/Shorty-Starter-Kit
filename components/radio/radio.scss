@@ -1,1 +1,6 @@
+.sk-choice { display: inline-flex; align-items: flex-start; gap: var(--space-2, .5rem); min-block-size: 2.5rem; padding-block: var(--space-2, .5rem); cursor: pointer; }
+.sk-choice__control { inline-size: 1.15em; block-size: 1.15em; flex: none; margin: .2em 0 0; accent-color: var(--color-primary); cursor: inherit; }
+.sk-choice:has(:disabled) { color: var(--color-on-disabled); cursor: not-allowed; }
+.sk-choice__control:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
 .sk-radio { border-radius: 50%; }

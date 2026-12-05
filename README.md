@@ -2,9 +2,11 @@
 
 Das Shorty Starter-Kit ist eine Projekterweiterung für die KI-gestützte Erstellung vollständiger Websites ohne vorhandene Designvorlage. In der Shorty-Plattform stellt der Core den Komponentenvertrag und die Werkzeuge bereit. Das Starter-Kit liefert Design-Tokens, Styles und wiederverwendbare Komponenten. Der Figma-to-HTML-Importer ist ein separater Weg für Projekte mit Designvorlage.
 
-Die Foundation ist implementiert. Der Core installiert globale Styles, Design-Tokens, Grid, Button und Icon in ein bestehendes Shorty-Projekt. Die Installation aus einem lokalen Kit-Verzeichnis übernimmt die Dateien einmalig und meldet Konflikte.
+Das Starter-Kit nutzt die Grid-Foundation von Shorty Core. Bei der lokalen Installation übernimmt der Core Abstände und Radien, Farben und Typografie einmalig in seine vorhandenen Design-Dateien. Individuell bearbeitete Dateien bleiben erhalten. Mit `--dry-run` lässt sich die Übernahme vorab prüfen.
 
-Input, Textarea, Select, Checkbox und Radio sind optional und einzeln installierbar.
+Geprüfter Core-Stand: `937dcdc7e1942640ca5af4cda66066a325c392de`.
+
+Button, Icon, Input, Textarea, Select, Checkbox und Radio sind selektiv installierbar. Der Installer wählt Icon als Abhängigkeit von Button automatisch mit aus.
 
 ```sh
 shorty install starter-kit --source ../Shorty-Starter-Kit --components input,textarea,select,checkbox,radio
@@ -21,6 +23,8 @@ Mit `--all` werden alle verfügbaren Komponenten installiert. Die Komponenten-Pa
 
 ## Verantwortlichkeiten
 
-Der Shorty Core stellt Installer, Komponenten-Page, Inspector und die Trennung von Entwicklungs- und Produktionsausgabe bereit. Das Starter-Kit liefert den Installationskatalog, die Foundation und ihre Vorschauinstanzen über den bestehenden Shorty Component Contract.
+Der Shorty Core stellt die Grid-Foundation, den Installer, die Komponenten-Page und den Inspector bereit. Das Starter-Kit liefert Designwerte, Komponenten sowie Instanzdaten und Varianten-Partials für die gemeinsame Entwicklungsoberfläche. Farben und Typografie visualisiert der Core aus den Projektstyles. Vorschauressourcen bleiben dem Entwicklungsbuild vorbehalten.
+
+Für spätere Interaktionen haben native Browserfunktionen und Vanilla JavaScript Vorrang. JavaScript-Bibliotheken bleiben projektspezifisch. Der funktionale Ausbau beginnt nach Fertigstellung des Figma-Importers. Gestalterischer Feinschliff bleibt zurückgestellt.
 
 **Der Styleguide visualisiert die Wirkung des Quellcodes, nicht den Quellcode selbst.** Die Standardvisualisierung bleibt unabhängig vom technischen Funktionsumfang der Komponenten bewusst minimalistisch.

@@ -1,16 +1,20 @@
 {
   "foundation": {
-    "components": [
-      "button",
-      "icon"
-    ],
-    "files": [
-      "assets/styles/starter-kit.scss",
-      "assets/styles/_variables.scss",
-      "assets/styles/_reset.scss",
-      "assets/styles/_typography.scss",
-      "assets/styles/_grid.scss",
-      "assets/styles/_form-controls.scss"
+    "components": [],
+    "files": [],
+    "designValues": [
+      {
+        "source": "assets/styles/design-values/_variables.scss",
+        "target": "assets/styles/_variables.scss"
+      },
+      {
+        "source": "assets/styles/_colors.scss",
+        "target": "assets/styles/_colors.scss"
+      },
+      {
+        "source": "assets/styles/_typography.scss",
+        "target": "assets/styles/_typography.scss"
+      }
     ]
   },
   "components": {
@@ -39,9 +43,7 @@
         "data/pages/components/components/icon-plus.json",
         "data/pages/components/components/icon-search.json",
         "layouts/components/icon.tpl",
-        "layouts/components/design-system.tpl",
-        "assets/preview/foundation.css",
-        "assets/preview/foundation.js",
+        "assets/preview/icon.css",
         "layouts/components/showcase-layout.tpl"
       ]
     },
@@ -78,7 +80,8 @@
         "data/pages/components/components/radio.json",
         "data/pages/components/components/radio-phone.json",
         "data/pages/components/components/radio-post.json",
-        "layouts/components/radio.tpl"
+        "layouts/components/radio.tpl",
+        "assets/preview/radio.css"
       ]
     }
   }
