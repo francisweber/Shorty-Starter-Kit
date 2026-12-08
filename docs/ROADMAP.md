@@ -1,37 +1,13 @@
-# Shorty Starter-Kit – Roadmap
+# Shorty Starter Kit Roadmap
 
-Stand: 05.12.2026
+## Complete baseline
 
-## 1. Foundation abgeschlossen
+The initial library contains Button, Icon, Input, Textarea, Select, Checkbox, and Radio. The Starter Kit supplies design values, component sources, and examples. Shorty Core supplies the editable Grid Foundation, local installation, Component Page, Inspector, and production build. See the [README](../README.md#install) for the verified public Core pin and installation.
 
-Die gemeinsame Grid-Foundation gehört zum Core. Das Starter-Kit liefert auswählbare Komponenten und Designwerte für die einmalige Übernahme in vorhandene Core-Foundation-Dateien. Installation aus einer lokalen Quelle, Validierung, responsive Komponenten-Page und Produktionsbuild wurden in einem getrennten Shorty-Projekt geprüft.
+## Demand-driven development
 
-## 2. Core-Voraussetzungen umgesetzt
+Maintain the existing components and verify compatibility when adopting a new Core pin. Add components when a project has a concrete need and the existing components cannot cover it through composition. A new component should have representative examples and remain selectively installable.
 
-Der Core verwaltet die einmalige Installation, rendert verschachtelte Komponenten über Twig und stellt Komponenten-Page, Inspector und Build-Isolation bereit. Der Core bietet die gemeinsame Gliederung in **UI Components** und **Components** sowie die Vorschau der Projektfarben und Typografie. Das Starter-Kit liefert Vorschauinstanzen, Varianten-Partials und den Messpunkt für das Grid-Overlay.
+Potential additions include responsive navigation and a mobile menu, header and footer, hero and text-image sections, accordion, tabs, slider, breadcrumb, pagination, and additional form controls. This list records possible work without setting a delivery order or release date.
 
-## 3. Funktionaler Ausbau nach Fertigstellung des Figma-Importers
-
-- Responsive Navigation und Mobile-Menü
-- Header und Footer
-- Hero
-- Text-Bild-Komponenten
-- Accordion, Tabs und Slider
-- Breadcrumb und Pagination
-- Erweiterte Formularelemente
-
-Interaktionen bevorzugen native Browserfunktionen und Vanilla JavaScript. JavaScript-Bibliotheken bleiben optional. Zweispaltige Typografie und weiterer gestalterischer Feinschliff sind zurückgestellt.
-
-## 4. Weitere offene Arbeit
-
-- Eigenständige Form-Komponente erst bei konkretem Bedarf, etwa für gemeinsame Validierung oder Fehlerbehandlung.
-- Konkrete Layout- und Seitenvorlagen für das spätere Referenzprojekt.
-- Installation direkt aus einem Git-Repository.
-
-## 5. Nicht im aktuellen Umfang
-
-Figma-Importer ändern oder umorganisieren, Magento/Hyvä weiterentwickeln, automatische Komponentenupdates, Synchronisierung, Paketmanager, eigene Formularvalidierung oder Backend-Verarbeitung. Kein eigenes Framework im Starter-Kit.
-
-## 6. Zusammenarbeit
-
-ChatGPT: fachliche Konzeption, Architekturentscheidungen, Arbeitsaufträge, Bewertung. Codex: gezielte technische Prüfung, Implementierung, Tests und Dokumentationspflege nach Freigabe. Ergebnisse jeweils kompakt mit geänderten Dateien, Tests, offenen Punkten und Abweichungen berichten. Keine unnötigen Wiederholungsanalysen.
+Prefer native browser APIs and vanilla JavaScript for new interactions. Libraries and frameworks remain a project choice. Visual polish and two-column typography are deferred.

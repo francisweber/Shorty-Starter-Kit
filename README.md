@@ -1,30 +1,36 @@
-# Shorty Starter-Kit
+# Shorty Starter Kit
 
-Das Shorty Starter-Kit ist eine Projekterweiterung für die KI-gestützte Erstellung vollständiger Websites ohne vorhandene Designvorlage. In der Shorty-Plattform stellt der Core den Komponentenvertrag und die Werkzeuge bereit. Das Starter-Kit liefert Design-Tokens, Styles und wiederverwendbare Komponenten. Der Figma-to-HTML-Importer ist ein separater Weg für Projekte mit Designvorlage.
+Shorty Starter Kit gives new Shorty projects a set of reusable UI components and design values. Start with Button, Icon, Input, Textarea, Select, Checkbox, and Radio. Each component comes with editable Twig templates, SCSS, a JSON data contract, and representative examples.
 
-Das Starter-Kit nutzt die Grid-Foundation von Shorty Core. Bei der lokalen Installation übernimmt der Core Abstände und Radien, Farben und Typografie einmalig in seine vorhandenen Design-Dateien. Individuell bearbeitete Dateien bleiben erhalten. Mit `--dry-run` lässt sich die Übernahme vorab prüfen.
+[Shorty Core](https://github.com/francisweber/Shorty-Core) provides the CLI, shared CSS Grid foundation, Component Page, Inspector, and static build. The Starter Kit is a starting point for projects built from scratch. The [Shorty Figma Importer](https://github.com/francisweber/Shorty-Figma-Importer) is a separate workflow for projects that start with a prepared Figma capture and reviewed mappings.
 
-Geprüfter Core-Stand: `937dcdc7e1942640ca5af4cda66066a325c392de`.
+## Install
 
-Button, Icon, Input, Textarea, Select, Checkbox und Radio sind selektiv installierbar. Der Installer wählt Icon als Abhängigkeit von Button automatisch mit aus.
+Set up a project using the [public Core Quick Start](https://github.com/francisweber/Shorty-Core#quick-start-shorty-200). This Starter Kit is verified with Shorty Core 2.0.0 at commit [`d8945c6`](https://github.com/francisweber/Shorty-Core/commit/d8945c69f9a0f3283aefbf5a23a39e92377c3747). Set `site.url` and build the pinned Docker image as described there.
+
+Clone the Starter Kit into a directory next to your project. Run these commands from the project directory with Node.js 24+ and Docker running.
 
 ```sh
-shorty install starter-kit --source ../Shorty-Starter-Kit --components input,textarea,select,checkbox,radio
-shorty serve 8080
+git clone https://github.com/francisweber/Shorty-Starter-Kit.git ../Shorty-Starter-Kit
+npm exec -- shorty install starter-kit --source ../Shorty-Starter-Kit --components button,input
+npm exec -- shorty validate
+npm exec -- shorty serve 3000
 ```
 
-Mit `--all` werden alle verfügbaren Komponenten installiert. Die Komponenten-Page ist im Entwicklungsbetrieb unter `/components.html` verfügbar.
+The example installs Button and Input and selects Icon as a Button dependency. Use `--all` for all seven components or add `--dry-run` to review the plan before writing. The installer copies the selected sources once and initializes the design values in the Core Foundation. Project-owned styles and files are preserved. You can edit the installed sources in your project.
 
-## Dokumentation
+Open the [Component Page](http://127.0.0.1:3000/components.html) to review examples, project colors and typography, and the responsive preview. Stop the server and run `npm exec -- shorty build` for static output in `dist/`. The production build excludes the generated Component Page and its preview resources.
 
-- [Architektur](docs/ARCHITECTURE.md) – Zuständigkeiten, Installation, Design-System und Core-Erweiterungen
-- [Komponenten-Inventar](docs/COMPONENTS.md) – Foundation, optionale Komponenten und Qualitätsanforderungen
-- [Roadmap](docs/ROADMAP.md) – Entwicklungsphasen, Abnahme und offene technische Entscheidungen
+## Documentation
 
-## Verantwortlichkeiten
+[Architecture](docs/ARCHITECTURE.md) · [Component inventory](docs/COMPONENTS.md) · [Roadmap](docs/ROADMAP.md)
 
-Der Shorty Core stellt die Grid-Foundation, den Installer, die Komponenten-Page und den Inspector bereit. Das Starter-Kit liefert Designwerte, Komponenten sowie Instanzdaten und Varianten-Partials für die gemeinsame Entwicklungsoberfläche. Farben und Typografie visualisiert der Core aus den Projektstyles. Vorschauressourcen bleiben dem Entwicklungsbuild vorbehalten.
+The seven components make up the initial library. New components are added when projects need them. Native browser APIs and vanilla JavaScript are preferred, and frontend libraries remain a project choice.
 
-Für spätere Interaktionen haben native Browserfunktionen und Vanilla JavaScript Vorrang. JavaScript-Bibliotheken bleiben projektspezifisch. Der funktionale Ausbau beginnt nach Fertigstellung des Figma-Importers. Gestalterischer Feinschliff bleibt zurückgestellt.
+## License
 
-**Der Styleguide visualisiert die Wirkung des Quellcodes, nicht den Quellcode selbst.** Die Standardvisualisierung bleibt unabhängig vom technischen Funktionsumfang der Komponenten bewusst minimalistisch.
+The Starter Kit is available under the [MIT License](LICENSE). Keep its copyright and license notice with copies or substantial portions you distribute, including sources copied into your project. The installer copies component resources, so retain a copy of the license with those sources.
+
+The kit uses system fonts and inline SVG icons and bundles no font files or JavaScript libraries. [Core build dependencies](https://github.com/francisweber/Shorty-Core/blob/main/THIRD-PARTY-NOTICES.md) retain their own licenses. For designs and assets used through the importer, see the [Figma Importer rights guide](https://github.com/francisweber/Shorty-Figma-Importer/blob/main/docs/RIGHTS.md).
+
+The six inline SVG icons in [the icon template](components/icon/icon.tpl) (arrow-right, check, close, menu, plus, and search) were generated with OpenAI Codex for this Starter Kit, according to the project owner.
