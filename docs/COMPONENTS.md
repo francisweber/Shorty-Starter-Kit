@@ -8,7 +8,7 @@ Grid, Container, Subgrid, Breakpoints und Ausgangskonfiguration kommen ausschlie
 
 Der Installer übernimmt die Designwerte einmalig über `foundation.designValues` in die vorhandenen Core-Foundation-Dateien. Die Komponenten-Page zeigt die daraus resultierenden Farb-Tokens und Projekt-Typografie unter **UI Components**.
 
-Allgemeine Werte für Komponenten und Vorschau sind `--space-1`, `--space-2`, `--space-3`, `--space-4`, `--space-6` und `--radius-small`. Button-Zustandswerte wie `--sk-button-bg` bleiben komponentenintern.
+Allgemeine Werte für Komponenten und Vorschau sind `--space-1`, `--space-2`, `--space-3`, `--space-4` und `--space-6`. Button-Zustandswerte wie `--sk-button-bg` bleiben komponentenintern.
 
 | Komponente | Umfang |
 |---|---|

@@ -2,5 +2,3 @@
 .sk-choice__control { inline-size: 1.15em; block-size: 1.15em; flex: none; margin: .2em 0 0; accent-color: var(--color-primary); cursor: inherit; }
 .sk-choice:has(:disabled) { color: var(--color-on-disabled); cursor: not-allowed; }
 .sk-choice__control:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-
-.sk-checkbox { border-radius: var(--radius-small); }

@@ -3,7 +3,7 @@
 .sk-field__control {
     inline-size: 100%; min-inline-size: 0; min-block-size: 2.5rem;
     padding: var(--space-2, .5rem) var(--space-3, .75rem);
-    border: 1px solid var(--color-field-border); border-radius: var(--radius-small, .25rem);
+    border: 1px solid var(--color-field-border);
     background-color: var(--color-surface); color: inherit; font: inherit;
 }
 .sk-field__control[readonly], .sk-field__control:disabled { background-color: var(--color-disabled); color: var(--color-on-disabled); }

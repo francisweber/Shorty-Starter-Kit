@@ -33,7 +33,9 @@ Der Katalog `starter-kit.json` ordnet der Foundation ihre Designwerte zu und dek
 
 Der Core stellt das gemeinsame Projektraster und den einzigen globalen SCSS-Einstieg `assets/styles/base.scss` bereit. Container, Spalten, Gaps und Breakpoints bleiben projektlokal unter Kontrolle des Core-Grid-Vertrags. Seitenbereiche belegen dieses Raster. Innerhalb einer Komponente bleiben Flexbox und eigenes CSS Grid möglich.
 
-Das Starter-Kit hinterlegt neutrale CSS Custom Properties. `foundation.designValues` ordnet drei Quellen den vorhandenen Projektdateien zu. Allgemeine Abstände und Radien aus `assets/styles/design-values/_variables.scss` ergänzt der Installer hinter der unveränderten Core-Grid-Definition in `_variables.scss`. Farben und Farbrollen kommen nach `_colors.scss`, Schriftdefinitionen und Typografierollen nach `_typography.scss`. Die einmalige Initialisierung setzt unveränderte Core-Platzhalter voraus. Individuell bearbeitete Dateien werden als Konflikte gemeldet. Das Kit fügt keinen parallelen globalen Einstieg hinzu.
+Das Starter-Kit hinterlegt neutrale CSS Custom Properties. `foundation.designValues` ordnet drei Quellen den vorhandenen Projektdateien zu. Allgemeine Abstände aus `assets/styles/design-values/_variables.scss` ergänzt der Installer hinter der unveränderten Core-Grid-Definition in `_variables.scss`. Farben und Farbrollen kommen nach `_colors.scss`, Schriftdefinitionen und Typografierollen nach `_typography.scss`. Die einmalige Initialisierung setzt unveränderte Core-Platzhalter voraus. Individuell bearbeitete Dateien werden als Konflikte gemeldet. Das Kit fügt keinen parallelen globalen Einstieg hinzu.
+
+Die Grundpalette nutzt Grautöne und eine rote Fehlerfarbe. Bedienzustände, Kontraste und Feldgrenzen gehören zur Basis. Buttons und Text-, Auswahl- und Mehrzeilenfelder erhalten ihre Ecken vom Projekt. Checkbox und Radio nutzen ihre native Darstellung. Bestehende Projekte behalten die bei der Installation übernommenen Werte, bis sie sich für eine Anpassung entscheiden.
 
 ## 5. Komponentenvertrag und Ressourcen
 

@@ -21,6 +21,10 @@ The example installs Button and Input and selects Icon as a Button dependency. U
 
 Open the [Component Page](http://127.0.0.1:3000/components.html) to review examples, project colors and typography, and the responsive preview. Stop the server and run `npm exec -- shorty build` for static output in `dist/`. The production build excludes the generated Component Page and its preview resources.
 
+## Styling
+
+The kit starts with a neutral palette, system typography, and readable interaction states. Define brand colors, corner radii, and other visual details in your project's styles. Installed sources and design values belong to the project. Later changes to the Starter Kit are adopted explicitly.
+
 ## Documentation
 
 [Architecture](docs/ARCHITECTURE.md) · [Component inventory](docs/COMPONENTS.md) · [Roadmap](docs/ROADMAP.md)
