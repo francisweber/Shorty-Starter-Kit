@@ -83,6 +83,23 @@
         "layouts/components/radio.tpl",
         "assets/preview/radio.css"
       ]
+    },
+    "slider": {
+      "resources": [
+        "data/pages/components/components/slider.json",
+        "data/pages/components/components/slider-narrow.json",
+        "layouts/components/slider.tpl",
+        "layouts/components/slider-preview-coast.tpl",
+        "layouts/components/slider-preview-text.tpl",
+        "layouts/components/slider-preview-walk.tpl",
+        "layouts/components/slider-preview-dunes.tpl",
+        "assets/preview/slider.css",
+        "assets/preview/slider-coast.png",
+        "assets/preview/slider-dunes.png"
+      ],
+      "requires": [
+        "button"
+      ]
     }
   }
 }

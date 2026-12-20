@@ -1,0 +1,42 @@
+{
+  "metadataVersion": 1,
+  "name": "Slider",
+  "description": "Horizontale, einrastende Vorschau für verschachtelte Komponenten und Twig-Partials.",
+  "category": "Content Components",
+  "dataSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": ["label", "slides"],
+    "properties": {
+      "label": { "type": "string", "pattern": "\\S" },
+      "pagination": { "type": "boolean" },
+      "showPosition": { "type": "boolean" },
+      "previousLabel": { "type": "string", "pattern": "\\S" },
+      "nextLabel": { "type": "string", "pattern": "\\S" },
+      "paginationLabel": { "type": "string", "pattern": "\\S" },
+      "slides": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "component": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+            "instance": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+            "partial": { "type": "string", "pattern": "^layouts/(?:[a-z0-9]+(?:-[a-z0-9]+)*/)*[a-z0-9]+(?:-[a-z0-9]+)*\\.tpl$" }
+          },
+          "additionalProperties": false,
+          "oneOf": [
+            {
+              "required": ["component", "instance"],
+              "properties": { "component": true, "instance": true, "partial": false }
+            },
+            {
+              "required": ["partial"],
+              "properties": { "partial": true, "component": false, "instance": false }
+            }
+          ]
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}

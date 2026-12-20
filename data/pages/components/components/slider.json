@@ -1,0 +1,9 @@
+{
+  "label": "Bilder und Text",
+  "pagination": true,
+  "slides": [
+    { "partial": "layouts/components/slider-preview-coast.tpl" },
+    { "partial": "layouts/components/slider-preview-text.tpl" },
+    { "partial": "layouts/components/slider-preview-dunes.tpl" }
+  ]
+}

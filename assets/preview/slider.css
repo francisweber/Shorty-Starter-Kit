@@ -1,0 +1,13 @@
+.kit-slider-narrow {
+    max-inline-size: 24rem;
+}
+
+.kit-slider-figure {
+    margin: 0;
+}
+
+.kit-slider-figure img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+}

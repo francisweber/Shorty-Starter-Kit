@@ -1,6 +1,6 @@
 # Shorty Starter Kit
 
-Shorty Starter Kit gives new Shorty projects a set of reusable UI components and design values. Start with Button, Icon, Input, Textarea, Select, Checkbox, and Radio. Each component comes with editable Twig templates, SCSS, a JSON data contract, and representative examples.
+Shorty Starter Kit gives new Shorty projects a set of reusable UI components and design values. Start with Button, Icon, Input, Textarea, Select, Checkbox, Radio, and Slider. Each component comes with editable Twig templates, SCSS, a JSON data contract, and representative examples.
 
 [Shorty Core](https://github.com/francisweber/Shorty-Core) provides the CLI, shared CSS Grid foundation, Component Page, Inspector, and static build. The Starter Kit is a starting point for projects built from scratch. The [Shorty Figma Importer](https://github.com/francisweber/Shorty-Figma-Importer) is a separate workflow for projects that start with a prepared Figma capture and reviewed mappings.
 
@@ -17,7 +17,7 @@ npm exec -- shorty validate
 npm exec -- shorty serve 3000
 ```
 
-The example installs Button and Input and selects Icon as a Button dependency. Use `--all` for all seven components or add `--dry-run` to review the plan before writing. The installer copies the selected sources once and initializes the design values in the Core Foundation. Project-owned styles and files are preserved. You can edit the installed sources in your project.
+The example installs Button and Input and selects Icon as a Button dependency. Use `--all` for all eight components or add `--dry-run` to review the plan before writing. The installer copies the selected sources once and initializes the design values in the Core Foundation. Project-owned styles and files are preserved. You can edit the installed sources in your project.
 
 Open the [Component Page](http://127.0.0.1:3000/components.html) to review examples, project colors and typography, and the responsive preview. Stop the server and run `npm exec -- shorty build` for static output in `dist/`. The production build excludes the generated Component Page and its preview resources.
 
@@ -29,7 +29,7 @@ The kit starts with a neutral palette, system typography, and readable interacti
 
 [Architecture](docs/ARCHITECTURE.md) · [Component inventory](docs/COMPONENTS.md) · [Roadmap](docs/ROADMAP.md)
 
-The seven components make up the initial library. New components are added when projects need them. Native browser APIs and vanilla JavaScript are preferred, and frontend libraries remain a project choice.
+The Slider is also available on its own using `--components slider`. The installer includes Button and its Icon dependency. See the [Slider contract](docs/COMPONENTS.md#slider) for use with project components and Twig partials. New components are added when projects need them. Native browser APIs and vanilla JavaScript are preferred, and frontend libraries remain a project choice.
 
 ## License
 

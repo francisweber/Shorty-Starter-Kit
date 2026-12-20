@@ -1,0 +1,8 @@
+{
+  "label": "Küstenpfad im schmalen Layout",
+  "showPosition": true,
+  "slides": [
+    { "partial": "layouts/components/slider-preview-walk.tpl" },
+    { "partial": "layouts/components/slider-preview-dunes.tpl" }
+  ]
+}

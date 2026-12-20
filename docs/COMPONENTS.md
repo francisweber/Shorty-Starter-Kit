@@ -44,7 +44,7 @@ Button und Icon erscheinen im Styleguide unter **UI Components**, sind aber nich
 | image | Responsive Bilddarstellung, Bildunterschrift |
 | card | Bild, Titel, Text, CTA |
 | accordion | Auf-/zuklappbare Inhalte |
-| slider | Wiederverwendbare Slider-Mechanik für Bilder, Cards, Zitate oder Inhalte; konkrete Komposition technisch prüfen |
+| slider | Implementiert. Horizontale Bühne für vorhandene Komponenten und Twig-Partials |
 | video | Lokale/externe Videos |
 | table | Tabellarische Inhalte |
 | quote | Einzelnes Zitat/Kundenstimme |
@@ -52,6 +52,29 @@ Button und Icon erscheinen im Styleguide unter **UI Components**, sind aber nich
 | gallery | Responsive Bildergalerie |
 | navigation | Wiederverwendbare Navigation für Header, Footer oder weitere Bereiche |
 | section-heading | Sektionsüberschrift mit optionaler Einführung |
+
+### Slider
+
+`slider` benötigt `label` und ein Array `slides`. Jeder Eintrag wählt entweder mit `component` und `instance` eine registrierte Komponente und ihre seitenlokale Instanz oder mit `partial` ein projektlokales Twig-Partial unter `layouts/`. Ein Partial erhält keinen impliziten Datenkontext und kann eigene Markup-Inhalte sowie weitere `component()`-Aufrufe enthalten. Projektdateien und Instanzdaten können frei kombiniert werden.
+
+```json
+{
+  "label": "Ausgewählte Inhalte",
+  "pagination": true,
+  "slides": [
+    { "component": "button", "instance": "kontakt" },
+    { "partial": "layouts/beispiel.tpl" }
+  ]
+}
+```
+
+Der Aufruf `{{ component('slider', 'auswahl') }}` liest in diesem Beispiel `data/pages/<seite>/components/auswahl.json`. Die erste Folie lädt `kontakt.json` aus demselben seitenlokalen Verzeichnis. Ein leeres Array erzeugt keine Bühne. Eine einzelne Folie erscheint ohne Navigation. Bei mehreren Folien zeigt jede Einrastposition genau eine Folie über die verfügbare Breite.
+
+Touch und Scrollen funktionieren nativ. Mit JavaScript stehen Vor und Zurück sowie die optionale Seitenauswahl zur Verfügung. Am fokussierten Sliderbereich wechseln Pfeiltasten die Folie. Pos1 und Ende springen zur ersten und letzten Folie. Interaktive Elemente in Folien behalten ihre native Tastaturbedienung. Bei reduzierter Bewegung erfolgt der Wechsel direkt. Nach dem Start von JavaScript ersetzen die Pfeile und optionalen Punkte den sichtbaren Scrollbalken. Ohne JavaScript bleibt der native Scrollbalken verfügbar. `previousLabel`, `nextLabel` und `paginationLabel` erlauben eigene Beschriftungen. `showPosition: true` macht die numerische Anzeige sichtbar. Die Position wird auch bei ausgeblendeter Anzeige für assistive Technik ausgegeben.
+
+Die Steuerung liegt als eigenes Element neben der Bühne im Slider-Markup. Ein Projekt kann `.sk-slider__controls` per CSS innerhalb von `.sk-slider` positionieren.
+
+Die selektive Installation des Sliders bringt Button und darüber Icon mit. Eigene Folienkomponenten müssen im Projekt verfügbar sein. Die Beispielbilder liegen als reine Entwicklungsressourcen unter `assets/preview/`.
 
 ## 4. Optionale Section Components
 
@@ -97,4 +120,4 @@ Responsive, zugängliche und semantische Darstellung, zentrale Tokens, vorhanden
 
 ## 7. Priorisierung
 
-Zuerst Foundation, dann Formular/UI als Kompositions-Praxistest, danach Rich Text, Image, Card, Accordion und Slider. Anschließend die für eine vollständige Referenzwebsite erforderlichen Section Components. Weitere Komponenten werden bedarfsorientiert ergänzt; das Inventar ist kein verpflichtender Umfang für die erste Veröffentlichung.
+Zuerst Foundation, dann Formular/UI als Kompositions-Praxistest, danach Rich Text, Image, Card und Accordion. Anschließend die für eine vollständige Referenzwebsite erforderlichen Section Components. Weitere Komponenten werden bedarfsorientiert ergänzt; das Inventar ist kein verpflichtender Umfang für die erste Veröffentlichung.

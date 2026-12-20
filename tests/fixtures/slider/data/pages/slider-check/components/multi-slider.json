@@ -1,0 +1,1 @@
+{"label":"Mehrere","pagination":true,"slides":[{"partial":"layouts/test-slide.tpl"},{"component":"button","instance":"slide-button"},{"component":"icon","instance":"slide-icon"}]}
