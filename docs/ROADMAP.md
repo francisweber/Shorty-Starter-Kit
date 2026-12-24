@@ -1,13 +1,13 @@
-# Shorty Starter Kit Roadmap
+# Starter Kit roadmap
 
-## Complete baseline
+## Version 0.2.0
 
-The initial library contains Button, Icon, Input, Textarea, Select, Checkbox, and Radio. The Slider adds a responsive stage for project components and Twig partials. The Starter Kit supplies design values, component sources, and examples. Shorty Core supplies the editable Grid Foundation, local installation, Component Page, Inspector, and production build. See the [README](../README.md#install) for the verified public Core pin and installation.
+The kit includes Button, Icon, Input, Textarea, Select, Checkbox and Radio from 0.1.0. Their data contracts remain compatible. The revised styles use a restrained palette with a teal Primary accent, neutral surfaces and visible focus and error states. The kit removes its earlier radius defaults for buttons and fields and its decorative quote border. Corners, brand colors and other design choices belong to the project.
 
-## Demand-driven development
+Slider is new. It combines native Scroll Snap with lightweight JavaScript, arrow controls, optional pagination and reduced-motion support. It accepts both registered component instances and project Twig partials. The release aligns the two slide ID fields with the public Core validator. [Slider contract](COMPONENTS.md#slider)
 
-Maintain the existing components and verify compatibility when adopting a new Core pin. Add components when a project has a concrete need and the existing components cannot cover it through composition. A new component should have representative examples and remain selectively installable.
+Projects already using 0.1.0 keep their installed copies. Review changes manually before replacing any local component sources or design values. Older Button or Icon copies can block Slider installation until their source and preview resources are reconciled. [Manual updates](ARCHITECTURE.md#updating-an-existing-project)
 
-Potential additions include responsive navigation and a mobile menu, header and footer, hero and text-image sections, accordion, tabs, breadcrumb, pagination, and additional form controls. This list records possible work without setting a delivery order or release date.
+## Maintenance
 
-Prefer native browser APIs and vanilla JavaScript for new interactions. Libraries and frameworks remain a project choice. Visual polish and two-column typography are deferred.
+Keep the kit small and verify installation, build, preview and keyboard behavior when updating the pinned Core commit. Add a component when a concrete project need warrants it and existing composition falls short. New interactions should use native browser APIs and vanilla JavaScript where practical. The kit keeps the visual baseline restrained so projects can apply their own design.
