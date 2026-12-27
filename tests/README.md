@@ -1,6 +1,6 @@
 # Local release checks
 
-Create a fresh project with the pinned public Core 2.1.0 and set its `site.url`. Use the setup steps in the main README, including `npm ci` and `shorty image build`. Set `STARTER_KIT` to the absolute path of the kit checkout you want to test. [Quickstart](../README.md#install)
+Create a fresh project with the pinned public Core 2.2.0 and set its `site.url`. Use the setup steps in the main README, including `npm ci` and `shorty image build`. Set `STARTER_KIT` to the absolute path of the kit checkout you want to test. [Quickstart](../README.md#install)
 
 ## Installation and build
 
@@ -13,7 +13,11 @@ npm exec -- shorty install starter-kit --source "$STARTER_KIT" --all
 npm exec -- shorty validate
 npm exec -- shorty build
 npm exec -- shorty build --component-css
+npm exec -- shorty build --format json
+npm exec -- shorty build --component-css --format json
 ```
+
+Check that a fresh project builds `dist/index.html` and `dist/404.html`, and that its custom page paths remain intact. Check that the JSON report lists the component types each page actually renders, including nested components. Compare the output files byte for byte with and without `--format json` in each CSS mode.
 
 To test per-component CSS, first render the desired components on a regular page. The flag exports CSS for rendered components, including nested ones. Check that the normal bundle is still present and that the production output excludes the Component Page, Inspector and preview assets. Repeat the production build after stopping the dev server to verify removal of stale development files.
 

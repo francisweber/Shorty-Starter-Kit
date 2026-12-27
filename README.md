@@ -1,17 +1,17 @@
-# Shorty Starter Kit 0.2.0
+# Shorty Starter Kit 0.2.1
 
 A starting point for Shorty projects built from scratch. The kit provides editable Twig, SCSS, JSON data contracts and examples for Button, Icon, Input, Textarea, Select, Checkbox, Radio and Slider. Shorty Core provides the CLI, shared CSS Grid Foundation, Component Page, Inspector and static build. The Figma Importer is a separate workflow for projects that start with a prepared design. [Shorty Core](https://github.com/francisweber/Shorty-Core) · [Shorty Figma Importer](https://github.com/francisweber/Shorty-Figma-Importer)
 
 ## Install
 
-You need Git with HTTPS access to GitHub, Node.js 24 or later, npm 10.2.0 or later and a running Docker Engine. This Starter Kit targets public Shorty Core 2.1.0 at the exact commit below. [Pinned Core source](https://github.com/francisweber/Shorty-Core/commit/a3749d58821ec74871874a7ce1436e56e9e65e0e)
+You need Git with HTTPS access to GitHub, Node.js 24 or later, npm 10.2.0 or later and a running Docker Engine. This Starter Kit targets public Shorty Core 2.2.0 at the exact install commit below. [Pinned Core source](https://github.com/francisweber/Shorty-Core/commit/cf8ce51e8b3c9bf7b135e9b4502effd531ccb7e5)
 
 Run these steps from a parent directory where `my-shorty-site` and `Shorty-Starter-Kit` are available as new directory names:
 
 ```sh
 core_bootstrap="$(mktemp -d)"
 git clone --no-checkout https://github.com/francisweber/Shorty-Core.git "$core_bootstrap"
-git -C "$core_bootstrap" checkout --detach a3749d58821ec74871874a7ce1436e56e9e65e0e
+git -C "$core_bootstrap" checkout --detach cf8ce51e8b3c9bf7b135e9b4502effd531ccb7e5
 git clone https://github.com/francisweber/Shorty-Starter-Kit.git Shorty-Starter-Kit
 mkdir my-shorty-site
 node "$core_bootstrap/bin/shorty.js" init my-shorty-site
@@ -45,7 +45,7 @@ npm exec -- shorty serve 3000
 
 Open the Component Page to try examples and use the Inspector to switch widths, toggle visibility and inspect the project grid when a grid marker is available. [Component Page](http://127.0.0.1:3000/components.html)
 
-Stop the dev server before building. The regular production build writes static output to `dist/` by default. The optional flag also exports a separate CSS file for each rendered component, including nested components.
+Stop the dev server before building. The regular production build writes static output to `dist/` by default. A fresh Core project builds `index.html` and `404.html`. Existing custom page paths still work. Use `--component-css` to also export CSS for rendered components with styles, including nested components. Use `--format json` for a machine-readable build report with the actual component types rendered on each page. The two options can be combined.
 
 ```sh
 npm exec -- shorty build
@@ -58,7 +58,7 @@ The production build excludes the generated Component Page, Inspector and develo
 
 The Starter Kit is available under the MIT License. Keep its copyright and license notice with copies or substantial portions you distribute, including sources copied into your project. The installer copies component resources, so retain a copy of the license with those sources. [MIT License](LICENSE)
 
-The kit uses system fonts and inline SVG icons and bundles no font files or JavaScript libraries. Core build dependencies retain their own licenses. [Core third-party notices](https://github.com/francisweber/Shorty-Core/blob/a3749d58821ec74871874a7ce1436e56e9e65e0e/THIRD-PARTY-NOTICES.md) · [Figma Importer rights guide](https://github.com/francisweber/Shorty-Figma-Importer/blob/main/docs/RIGHTS.md)
+The kit uses system fonts and inline SVG icons and bundles no font files or JavaScript libraries. Core build dependencies retain their own licenses. [Core third-party notices](https://github.com/francisweber/Shorty-Core/blob/cf8ce51e8b3c9bf7b135e9b4502effd531ccb7e5/THIRD-PARTY-NOTICES.md) · [Figma Importer rights guide](https://github.com/francisweber/Shorty-Figma-Importer/blob/main/docs/RIGHTS.md)
 
 The six inline SVG icons (arrow-right, check, close, menu, plus and search) were generated with OpenAI Codex for this Starter Kit, according to the project owner. [Icon template](components/icon/icon.tpl)
 

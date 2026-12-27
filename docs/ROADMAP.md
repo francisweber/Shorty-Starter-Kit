@@ -1,5 +1,9 @@
 # Starter Kit roadmap
 
+## Version 0.2.1
+
+This compatibility and documentation release updates the public Shorty Core pin to 2.2.0. The kit sources and component contracts are identical to 0.2.0. Existing projects can continue using their installed copies without migration or reinstallation. [Quickstart](../README.md#install)
+
 ## Version 0.2.0
 
 The kit includes Button, Icon, Input, Textarea, Select, Checkbox and Radio from 0.1.0. Their data contracts remain compatible. The revised styles use a restrained palette with a teal Primary accent, neutral surfaces and visible focus and error states. The kit removes its earlier radius defaults for buttons and fields and its decorative quote border. Corners, brand colors and other design choices belong to the project.
