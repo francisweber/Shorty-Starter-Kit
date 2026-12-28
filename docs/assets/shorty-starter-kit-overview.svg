@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Shorty Starter Kit — Studio North</title>
+<desc id="description">Eight editable UI components from Shorty Starter Kit lead to a custom Studio North website on desktop and mobile. The red buttons and project slider show how neutral controls can be styled.</desc>
+<defs>
+<g id="window">
+      <rect x="0" y="59" width="776" height="607" fill="none" stroke="#000" stroke-width="3"/>
+      <path d="M0 101.5h776" stroke="#000" stroke-width="3"/>
+      <circle cx="36" cy="80" r="7.5"/>
+      <circle cx="62" cy="80" r="7.5"/>
+      <circle cx="88" cy="80" r="7.5"/>
+    </g>
+    <pattern id="concrete" patternUnits="userSpaceOnUse" width="63" height="46" patternTransform="skewY(-31)">
+      <path fill="#dedede" d="M0 0h63v46H0z"/>
+      <circle cx="17" cy="11" r="1.8" fill="#505050"/>
+      <circle cx="47" cy="36" r="1.4" fill="#555"/>
+      <circle cx="10" cy="33" r=".9" fill="#999"/>
+      <circle cx="54" cy="14" r=".9" fill="#999"/>
+    </pattern>
+    <pattern id="side" patternUnits="userSpaceOnUse" width="46" height="46" patternTransform="skewY(34)">
+      <path fill="#999" d="M0 0h46v46H0z"/>
+      <circle cx="13" cy="14" r="1.8" fill="#222"/>
+      <circle cx="35" cy="37" r="1.5" fill="#333"/>
+    </pattern>
+    <clipPath id="facade"><path d="M280 175h506.5v295H280z"/></clipPath>
+    <g id="caption" stroke="#888" stroke-width="11">
+      <path d="M0 620h189M0 639h145"/>
+    </g>
+    <g id="arrow" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round">
+      <path d="M0 362h58m-13-14 13 14-13 14"/>
+    </g>
+    
+<g id="mountain">
+      <path d="M0 0h228v108H0z" fill="#e8e8e8"/>
+      <path d="M0 78l65-27 53 7 30-12 38 23 14-5 28 12v32H0z" fill="#9c9c9c"/>
+      <circle cx="183" cy="26.5" r="18.5" fill="#d71920"/>
+      <path d="M0 66l87-49 90 68 51 23H0z" fill="#0c0c0c"/>
+      <path d="M87 20l-4 12 1 11-16 24 22-12 71 40-28-33 4-1z" fill="#fff"/>
+    </g>
+    
+<g id="logo"><path d="M50 153l27-35 13 17-14 18zM80 153l25-32 23 32z"/>
+    </g>
+<g id="header"><use xlink:href="#logo"/><path d="M515 136h58m34 0h58m34 0h58" stroke="#888" stroke-width="11"/>
+    </g>
+<g id="building"><g clip-path="url(#facade)">
+      <path d="M290 459l162-69v90H290z" fill="#181818"/>
+      <path d="M290 480v-22l158-66v88h-16v-43l-112 43z" fill="url(#concrete)" stroke="#000" stroke-width="2"/>
+      <path d="M405 396l260-152 124 78v154H449v-64z" fill="#222" stroke="#000" stroke-width="2.4"/>
+      <path d="M468 386l188-102 133 75v118H468z" fill="#0c0c0c" stroke="#000" stroke-width="3"/>
+      <path d="M560 411q17-61 91-91v54z" fill="#bcbcbc"/>
+      <path d="M468 385v86m51-111v67m41-89v72m43-95v80m50-108v88m52-61v46" stroke="#777" stroke-width="3"/>
+      <path d="M519 382v41m41-65v49m43-73v52m50-74v57" stroke="#fff" stroke-width="3"/>
+      <path d="M405 347l260-163 124 85v58l-124-77-260 146z" fill="url(#concrete)" stroke="#000" stroke-width="2.5"/>
+      <path d="M665 184l124 85v58l-124-77z" fill="url(#side)" stroke="#000" stroke-width="2.3"/>
+      <path d="M478 442l260-112 51 31v117h-51v-54l-178 54h-82z" fill="url(#concrete)" stroke="#111" stroke-width="2.2"/>
+      <path d="M738 330l51 31v117h-51z" fill="url(#side)" stroke="#111" stroke-width="2.2"/>
+    </g>
+
+    </g>
+<g id="hero"><text x="47" y="265" font-size="63" font-weight="700" textLength="379" lengthAdjust="spacingAndGlyphs" stroke="#000" stroke-width="2">Studio North</text>
+    <path d="M50 305h307M50 334h258M50 363h208" stroke="#858585" stroke-width="12"/>
+    <path d="M50 397h158v37H50z" fill="#d71920"/>
+
+    <use xlink:href="#building"/></g>
+<g id="cards"><use xlink:href="#mountain" x="34" y="492"/><g transform="translate(288 492)">
+      <path d="M0 0h228v108H0z" fill="#e8e8e8"/>
+      <path d="M0 61l22-7 32 10 50-8 43 14 21-7 14 6 22-14 24 13v40H0z" fill="#aaa"/>
+      <circle cx="153" cy="32" r="18.5" fill="#d71920"/>
+      <path d="M0 79l44-12 23-14 15 6 27-22 31 30 14-3 36 24 38 12v8H0z" fill="#0c0c0c"/>
+      <path d="M37 88l30-32 14 6-29 25 3-6zm50 7 21-30-2-9 4-15 31 34-17-3 3 13-12-4zm56-25 10-4 10 15z" fill="#fff"/>
+    </g>
+    <g transform="translate(542 492)">
+      <path d="M0 0h228v108H0z" fill="#e8e8e8"/>
+      <path d="M0 59l24-7 12 1 21-11 38 12 50 4 24 5 38-9 21 6v48H0z" fill="#999"/>
+      <circle cx="187" cy="30" r="18.5" fill="#d71920"/>
+      <path d="M0 84l92-31 40-21 54 35 13-2 29 14v29H0z" fill="#0c0c0c"/>
+      <path d="M43 98l100-27-12-5-21-2 28-12-3-7 51 27-55 13-16 14z" fill="#fff"/>
+    </g>
+    <use xlink:href="#caption" x="34"/><use xlink:href="#caption" x="288"/><use xlink:href="#caption" x="542"/>
+  </g>
+
+  
+</defs>
+<rect width="2172" height="724" fill="white"/>
+<g transform="translate(18 61) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Button</text><g transform="translate(230 46) scale(1)"><rect x="0" y="0" width="110" height="41" fill="black" stroke="black" stroke-width="3"/><path d="M19 21h72" stroke="white" stroke-width="6" fill="none"/></g></g><g transform="translate(411 61) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Icon</text><g transform="translate(280 46) scale(1)"><path d="M0 21h49m-19-19 19 19-19 19" stroke="black" stroke-width="6" fill="none"/></g></g><g transform="translate(18 217) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Input</text><g transform="translate(230 46) scale(1)"><rect x="0" y="0" width="114" height="42" fill="white" stroke="black" stroke-width="3"/><path d="M15 10v22" stroke="black" stroke-width="4" fill="none"/></g></g><g transform="translate(411 217) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Textarea</text><g transform="translate(230 46) scale(1)"><rect x="0" y="-7" width="114" height="56" fill="white" stroke="black" stroke-width="3"/><path d="M13 9h69m-69 12h47m39 20 7-7m-17 7 17-17" stroke="black" stroke-width="3" fill="none"/></g></g><g transform="translate(18 373) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Select</text><g transform="translate(230 46) scale(1)"><rect x="0" y="0" width="114" height="42" fill="white" stroke="black" stroke-width="3"/><path d="M12 20h42m23-6 11 12 11-12" stroke="black" stroke-width="4" fill="none"/></g></g><g transform="translate(411 373) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Checkbox</text><g transform="translate(300 46) scale(1)"><rect x="0" y="0" width="41" height="41" fill="white" stroke="black" stroke-width="3"/><path d="M8 20l10 10 16-21" stroke="black" stroke-width="5" fill="none"/></g></g><g transform="translate(18 529) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Radio</text><g transform="translate(297 46) scale(1)"><circle cx="22" cy="21" r="22" fill="black"/><circle cx="22" cy="21" r="19" fill="white"/><circle cx="22" cy="21" r="11" fill="black"/></g></g><g transform="translate(411 529) scale(1)"><rect x="0" y="0" width="370" height="134" fill="white" stroke="black" stroke-width="3"/><text x="22" y="80" font-size="33" font-weight="700" fill="black">Slider</text><g transform="translate(190 46) scale(1)"><rect x="0" y="-7" width="98" height="56" fill="#ddd" stroke="black" stroke-width="2"/><rect x="106" y="-7" width="23" height="56" fill="white" stroke="black" stroke-width="2"/><path d="M-16 13l-9 9 9 9m160-18 9 9-9 9" stroke="black" stroke-width="4" fill="none"/></g></g><use xlink:href="#arrow" x="807"/>
+  <rect x="884" y="251" width="404" height="222"/>
+  <g fill="#fff" stroke="#fff" font-weight="700">
+    <text x="918" y="357" font-size="84" textLength="270" lengthAdjust="spacingAndGlyphs" stroke-width="3.5">Shorty</text>
+    <text x="916" y="432" font-size="62" font-weight="700" fill="white">Starter Kit</text>
+  </g>
+  <use xlink:href="#arrow" x="1307"/>
+
+  
+<g transform="translate(1375 0) scale(.883)">
+<use xlink:href="#window" x="12"/><path d="M12 169h776" stroke="#000" stroke-width="2.7"/>
+<use xlink:href="#header"/><use xlink:href="#hero"/><use xlink:href="#cards"/>
+<path d="M66 415h70m16 0h38m-11-11 11 11-11 11" fill="none" stroke="white" stroke-width="4"/></g>
+<g transform="translate(1919 231)">
+<rect x="-9" y="-9" width="247" height="466" rx="33" fill="white"/>
+<rect width="229" height="448" rx="24" stroke="black" stroke-width="6" fill="white"/>
+<use xlink:href="#logo" transform="translate(-1 -37) scale(.48)"/>
+<path d="M180 20h28m-28 9h28m-28 9h28M2 54h225" stroke="black" stroke-width="3"/>
+<text x="18" y="100" font-size="31" font-weight="700" stroke="black" stroke-width=".75">Studio North</text>
+<path d="M19 122h163M19 136h124" stroke="#888" stroke-width="6"/>
+<rect x="19" y="151" width="77" height="19" fill="#d71920"/>
+<use xlink:href="#building" transform="translate(-111 102) scale(.428)"/>
+<use xlink:href="#mountain" transform="translate(18 317) scale(.845)"/>
+<path d="M26 160h34m9 0h19m-6-6 6 6-6 6" fill="none" stroke="white" stroke-width="2.3"/><path d="M18 350h25v28H18zM186 350h25v28h-25z"/><path d="M34 357l-7 7 7 7M195 357l7 7-7 7" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="97" cy="425" r="4.7" fill="#d71920"/><circle cx="114" cy="425" r="4.7" fill="#aaa"/><circle cx="131" cy="425" r="4.7" fill="#aaa"/>
+</g></svg>
+

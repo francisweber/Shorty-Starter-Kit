@@ -1,5 +1,9 @@
 # Shorty Starter Kit 0.2.1
 
+**From essential UI components to responsive websites.**
+
+![Eight editable UI components from Shorty Starter Kit used to create a custom responsive website for desktop and mobile devices.](docs/assets/shorty-starter-kit-overview.svg)
+
 A starting point for Shorty projects built from scratch. The kit provides editable Twig, SCSS, JSON data contracts and examples for Button, Icon, Input, Textarea, Select, Checkbox, Radio and Slider. Shorty Core provides the CLI, shared CSS Grid Foundation, Component Page, Inspector and static build. The Figma Importer is a separate workflow for projects that start with a prepared design. [Shorty Core](https://github.com/francisweber/Shorty-Core) · [Shorty Figma Importer](https://github.com/francisweber/Shorty-Figma-Importer)
 
 ## Install
